@@ -80,5 +80,5 @@ description: 用户痛点驱动的竞品情报分析(档案制 + 痛点坐标系
 
 ## 五、设计来源
 
-- 档案制 / 痛点坐标系 / 覆盖矩阵与相关性排序 / 素材分层 / 失败案例建档 / 启示落地:提炼自"小满 Dating"项目竞品研究方法论(实战验证于 13 份竞品档案)。
+- 档案制 / 痛点坐标系 / 覆盖矩阵与相关性排序 / 素材分层 / 失败案例建档 / 启示落地:提炼自一个 Dating App 创业项目竞品研究方法论(实战验证于 13 份竞品档案)。
 - 目标先行 / 五类竞品集 / SWOT·五力·PESTEL / 定位图 / battle card / 引用规范:吸收自社区主流竞品分析 skill(Competitor Analyst、Startup Competitors、Business Competitor Analysis 等)与经典商业框架。
